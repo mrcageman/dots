@@ -31,6 +31,9 @@ return {
         "jsonc",
         "markdown",
         "yaml",
+        "typescript",
+        "vue",
+        "javascript"
       }
 
       opts.formatters_by_ft = {}
