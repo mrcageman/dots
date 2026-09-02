@@ -1,25 +1,23 @@
-set -x ZELLIJ_AUTO_EXIT true
-
-if status is-interactive
-  export ZELLIJ_CONFIG_DIR=$HOME/.config/zellij
-
-  if [ "$TERM" = "xterm-ghostty" ]
-    eval (zellij setup --generate-auto-start fish | string collect)
-  end
-end
-
-set fish_greeting ""
-
 if test -d /opt/homebrew/bin
   /opt/homebrew/bin/brew shellenv | source
 end
+
+if status is-interactive
+end
+
+set fish_greeting ""
+fish_add_path "$HOME/.local/bin"
+fish_add_path "/Applications/Obsidian.app/Contents/MacOS"
+
 
 mise activate fish | source
 zoxide init fish | source
 starship init fish | source
 
+
 # Aliases 
 alias ws="cd $HOME/workspace"
+alias cat="bat"
 
 alias ls="eza -lh --group-directories-first --icons=auto"
 alias lsa="ls -a"
@@ -45,4 +43,15 @@ alias gl="git pull"
 alias gp="git push"
 alias gpf="git push --force-with-lease"
 
+# Added by OrbStack: command-line tools and integration
+# This won't be added again if you remove it.
+source ~/.orbstack/shell/init2.fish 2>/dev/null || :
+
+
+# pnpm
+set -gx PNPM_HOME "/Users/dkooijmans/Library/pnpm"
+if not string match -q -- $PNPM_HOME $PATH
+  set -gx PATH "$PNPM_HOME" $PATH
+end
+# pnpm end
 

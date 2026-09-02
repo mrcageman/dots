@@ -1,10 +1,23 @@
 return {
   {
-    "catppuccin/nvim",
+    "Yazeed1s/oh-lucy.nvim",
     config = function()
-      vim.cmd("colorscheme catppuccin-mocha")
-    end,
+      vim.cmd("colorscheme oh-lucy-evening")
+    end
   },
+  -- {
+  --   "kepano/flexoki-neovim",
+  --   name = "flexoki",
+  --   config = function()
+  --     vim.cmd("colorscheme flexoki-dark")
+  --   end
+  -- },
+  -- {
+  --   "catppuccin/nvim",
+  --   config = function()
+  --     vim.cmd("colorscheme catppuccin-mocha")
+  --   end,
+  -- },
   {
     "nvim-mini/mini.icons",
     opts = {},

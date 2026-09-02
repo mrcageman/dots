@@ -1,5 +1,14 @@
 [tools]
+deno = "latest"
+fzf = "latest"
 go = "latest"
 neovim = "latest"
 node = "lts"
+odin = "latest"
 pnpm = "latest"
+ripgrep = "latest"
+rust = "latest"
+zig = "latest"
+
+[tool_alias]
+neovim = "aqua:neovim/neovim"

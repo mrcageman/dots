@@ -1,15 +1,12 @@
-theme = Catppuccin Mocha 
+#theme = TokyoNight Moon
+theme = oh-lucy-evening
 
-font-family = CaskaydiaCove Nerd Font
+font-family = JetBrains Maple Mono
 font-size = 11
 font-thicken = true
 
-macos-option-as-alt = true
+macos-option-as-alt = left
+
+command=/opt/homebrew/bin/fish
 shell-integration = fish
 
-keybind = cmd+t=unbind
-keybind = cmd+n=unbind 
-keybind = cmd+c=unbind 
-keybind = cmd+w=unbind 
-keybind = cmd+opt+left=unbind 
-keybind = cmd+opt+right=unbind
