@@ -25,19 +25,16 @@ alias lt="eza --tree --level=2 --long --icons --git"
 alias lta="lt -a"
 alias ff="fzf --preview 'bat --style=numbers --color=always {}'"
 
-alias c="clear"
-alias d="docker"
-alias p="pnpm"
 alias pm="pnpm"
 alias px="pnpx"
 alias vi="nvim"
 
-alias g="git"
+alias ga="git add"
 alias gc="git commit -m"
 alias gca="git commit -am"
 alias gco="git checkout"
-alias gs="git status"
-alias gst="git stash --include-untracked"
+alias gst="git status"
+alias gs="git stash --include-untracked"
 alias glg="git log --graph --pretty=format:'%Cred%h%Creset -%C(yellow)%d%Creset %s %Cgreen(%cr) %C(bold blue)<%an>%Creset' --abbrev-commit --date=relative"
 alias gl="git pull"
 alias gp="git push"
@@ -55,3 +52,7 @@ if not string match -q -- $PNPM_HOME $PATH
 end
 # pnpm end
 
+
+
+# Added by Antigravity CLI installer
+set -gx PATH "/Users/dkooijmans/.local/bin" $PATH
